@@ -35,7 +35,7 @@ Navigate through my university journey by exploring the semester folders below:
 
 ---
 
-## 💡 How I Use This Journal
+## 💡 How I Use This Journal 
 - **Revision:** Before exams, I rely on the notes and past papers archived here.
 - **Continuous Practice:** Returning to older code (like my DSA implementations) to refine and optimize.
 - **Resource Sharing:** Keeping a centralized place for every essential book and document so I never lose them.
